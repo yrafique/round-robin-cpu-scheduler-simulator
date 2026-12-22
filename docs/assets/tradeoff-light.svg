@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 352" width="640" height="352" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The same five processes with a quantum of 10 and of 50</title>
+<desc id="d">With a quantum of 10 the CPU needs 17 slices and 170 time units, 14 of them idle. With a quantum of 50 it needs 5 slices and 250 time units, 94 of them idle.</desc>
+<defs><pattern id="idle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e07f00" opacity=".16"/><path d="M0 0v7" stroke="#e07f00" stroke-width="3.5"/></pattern></defs>
+<rect width="640" height="352" rx="20" fill="#f6f8fa"/>
+<text x="28" y="50" font-size="26" font-weight="700" fill="#1f2328" text-anchor="start">Quantum 10</text>
+<text x="612" y="50" font-size="24" font-weight="400" fill="#59636e" text-anchor="end">17 slices, 170 time units</text>
+<rect x="29" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="52.36" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="75.72" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="99.08" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="122.44" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="145.8" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="169.16" y="66" width="9.68" height="48" rx="4" fill="#e07f00"/><rect x="179.84" y="66" width="10.68" height="48" rx="4" fill="url(#idle)"/>
+<rect x="192.52" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="215.88" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="239.24" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="262.6" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="285.96" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="309.32" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="332.68" y="66" width="12.016" height="48" rx="4" fill="#e07f00"/><rect x="345.696" y="66" width="8.344" height="48" rx="4" fill="url(#idle)"/>
+<rect x="356.04" y="66" width="21.36" height="48" rx="4" fill="#e07f00"/>
+<rect x="379.4" y="66" width="12.016" height="48" rx="4" fill="#e07f00"/><rect x="392.416" y="66" width="8.344" height="48" rx="4" fill="url(#idle)"/>
+<rect x="402.76" y="66" width="19.024" height="48" rx="4" fill="#e07f00"/><rect x="422.784" y="66" width="1.336" height="48" rx="4" fill="url(#idle)"/>
+<text x="28" y="144" font-size="24" font-weight="400" fill="#59636e" text-anchor="start">156 of work, 14 idle</text>
+<text x="28" y="190" font-size="26" font-weight="700" fill="#1f2328" text-anchor="start">Quantum 50</text>
+<text x="612" y="190" font-size="24" font-weight="400" fill="#59636e" text-anchor="end">5 slices, 250 time units</text>
+<rect x="29" y="206" width="105.456" height="48" rx="4" fill="#e07f00"/><rect x="135.456" y="206" width="8.344" height="48" rx="4" fill="url(#idle)"/>
+<rect x="145.8" y="206" width="21.36" height="48" rx="4" fill="#e07f00"/><rect x="168.16" y="206" width="92.44" height="48" rx="4" fill="url(#idle)"/>
+<rect x="262.6" y="206" width="33.04" height="48" rx="4" fill="#e07f00"/><rect x="296.64" y="206" width="80.76" height="48" rx="4" fill="url(#idle)"/>
+<rect x="379.4" y="206" width="82.096" height="48" rx="4" fill="#e07f00"/><rect x="462.496" y="206" width="31.704" height="48" rx="4" fill="url(#idle)"/>
+<rect x="496.2" y="206" width="112.464" height="48" rx="4" fill="#e07f00"/><rect x="609.664" y="206" width="1.336" height="48" rx="4" fill="url(#idle)"/>
+<text x="28" y="284" font-size="24" font-weight="400" fill="#59636e" text-anchor="start">156 of work, 94 idle</text>
+<rect x="28" y="312" width="22" height="22" rx="4" fill="#e07f00"/>
+<text x="60" y="330" font-size="24" font-weight="400" fill="#59636e" text-anchor="start">working</text>
+<rect x="172" y="312" width="22" height="22" rx="4" fill="url(#idle)"/>
+<text x="204" y="330" font-size="24" font-weight="400" fill="#59636e" text-anchor="start">done early, slice still running</text>
+</svg>

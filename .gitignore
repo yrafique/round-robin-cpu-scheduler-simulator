@@ -1,0 +1,4 @@
+round_robin
+Summary.txt
+window=*.txt
+.DS_Store

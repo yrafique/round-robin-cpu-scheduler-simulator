@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 384" width="640" height="384" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How the simulator works</title>
+<desc id="d">Jobs move from PF.txt into a queue that holds one window. The CPU runs one slice of the first job. A job with work left goes to the back of the queue, a finished job is logged, and an empty queue loads the next window.</desc>
+<defs><pattern id="idle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#e07f00" opacity=".16"/><path d="M0 0v7" stroke="#e07f00" stroke-width="3.5"/></pattern></defs>
+<rect width="640" height="384" rx="20" fill="#f6f8fa"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1l8 4-8 4z" fill="#59636e"/></marker></defs>
+<rect x="24" y="104" width="164" height="96" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/><text x="106" y="146" font-size="26" font-weight="700" fill="#1f2328" text-anchor="middle">PF.txt</text><text x="106" y="178" font-size="24" font-weight="400" fill="#59636e" text-anchor="middle">10,000 jobs</text>
+<rect x="240" y="104" width="164" height="96" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/><text x="322" y="146" font-size="26" font-weight="700" fill="#1f2328" text-anchor="middle">Queue</text><text x="322" y="178" font-size="24" font-weight="400" fill="#59636e" text-anchor="middle">one window</text>
+<rect x="456" y="104" width="160" height="96" rx="16" fill="#e07f00" stroke="#e07f00" stroke-width="2"/><text x="536" y="146" font-size="26" font-weight="700" fill="#1f1300" text-anchor="middle">CPU</text><text x="536" y="178" font-size="24" font-weight="400" fill="#1f1300" text-anchor="middle">one slice</text>
+<rect x="456" y="262" width="160" height="96" rx="16" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/><text x="536" y="304" font-size="26" font-weight="700" fill="#1f2328" text-anchor="middle">Done</text><text x="536" y="336" font-size="24" font-weight="400" fill="#59636e" text-anchor="middle">log times</text>
+<path d="M190 152H234" fill="none" stroke="#59636e" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M406 152H450" fill="none" stroke="#59636e" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M536 202V256" fill="none" stroke="#59636e" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<path d="M536 102C536 40 322 40 322 96" fill="none" stroke="#59636e" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="429" y="40" font-size="24" font-weight="400" fill="#59636e" text-anchor="middle">work left: back of the queue</text>
+<path d="M454 310H106V206" fill="none" stroke="#59636e" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="270" y="296" font-size="24" font-weight="400" fill="#59636e" text-anchor="middle">queue empty: next window</text>
+</svg>

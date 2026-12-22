@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Round-Robin Scheduling</title>
+<desc id="d">Timeline of five processes sharing one CPU in turns of 10 time units, taken from the program's log. They need 17 turns. Three processes finish and leave, and the last turns are partly idle.</desc>
+<defs><pattern id="idle" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ff9f0a" opacity=".16"/><path d="M0 0v7" stroke="#ff9f0a" stroke-width="3.5"/></pattern></defs>
+<rect width="640" height="440" rx="20" fill="#161b22"/>
+<style>.s{animation:in .4s ease-out both}@keyframes in{from{opacity:0}}@media (prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<svg x="28" y="28" width="72" height="72" viewBox="0 0 512 512">
+<defs><linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#F08C00"/><stop offset="1" stop-color="#C46200"/></linearGradient></defs>
+<rect width="512" height="512" rx="115" fill="url(#tile)"/>
+<g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+<path d="M286.8 121.4A138 138 0 0 1 389.5 218"/><path d="M382 311.9A138 138 0 0 1 256 394A138 138 0 0 1 184.2 373.8"/><path d="M127.2 306.4A138 138 0 0 1 208.8 126.3"/><path d="M148 102l64 24-31 62"/>
+</g><circle cx="256" cy="256" r="40" fill="#fff"/>
+</svg>
+<text x="118" y="60" font-size="34" font-weight="700" fill="#f0f6fc" text-anchor="start" letter-spacing="-0.6">Round-Robin Scheduling</text>
+<text x="118" y="94" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="start">How long should each turn on the CPU last?</text>
+<text x="28" y="159" font-size="24" font-weight="600" fill="#f0f6fc" text-anchor="start">P0</text>
+<path d="M76 151H611.5" stroke="#3d444d" stroke-width="2"/>
+<text x="28" y="201" font-size="24" font-weight="600" fill="#f0f6fc" text-anchor="start">P1</text>
+<path d="M76 193H611.5" stroke="#3d444d" stroke-width="2"/>
+<text x="28" y="243" font-size="24" font-weight="600" fill="#f0f6fc" text-anchor="start">P2</text>
+<path d="M76 235H611.5" stroke="#3d444d" stroke-width="2"/>
+<text x="28" y="285" font-size="24" font-weight="600" fill="#f0f6fc" text-anchor="start">P3</text>
+<path d="M76 277H611.5" stroke="#3d444d" stroke-width="2"/>
+<text x="28" y="327" font-size="24" font-weight="600" fill="#f0f6fc" text-anchor="start">P4</text>
+<path d="M76 319H611.5" stroke="#3d444d" stroke-width="2"/>
+<g class="s" style="animation-delay:0.00s"><rect x="77" y="134" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:0.22s"><rect x="108.5" y="176" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:0.44s"><rect x="140" y="218" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:0.66s"><rect x="171.5" y="260" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:0.88s"><rect x="203" y="302" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:1.10s"><rect x="234.5" y="134" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:1.32s"><rect x="266" y="218" width="13.75" height="34" rx="4" fill="#ff9f0a"/><rect x="280.75" y="218" width="14.75" height="34" rx="4" fill="url(#idle)"/></g>
+<g class="s" style="animation-delay:1.54s"><rect x="297.5" y="260" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:1.76s"><rect x="329" y="302" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:1.98s"><rect x="360.5" y="134" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:2.20s"><rect x="392" y="260" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:2.42s"><rect x="423.5" y="302" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:2.64s"><rect x="455" y="134" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:2.86s"><rect x="486.5" y="260" width="16.9" height="34" rx="4" fill="#ff9f0a"/><rect x="504.4" y="260" width="11.6" height="34" rx="4" fill="url(#idle)"/></g>
+<g class="s" style="animation-delay:3.08s"><rect x="518" y="302" width="29.5" height="34" rx="4" fill="#ff9f0a"/></g>
+<g class="s" style="animation-delay:3.30s"><rect x="549.5" y="134" width="16.9" height="34" rx="4" fill="#ff9f0a"/><rect x="567.4" y="134" width="11.6" height="34" rx="4" fill="url(#idle)"/></g>
+<g class="s" style="animation-delay:3.52s"><rect x="581" y="302" width="26.35" height="34" rx="4" fill="#ff9f0a"/><rect x="608.35" y="302" width="2.15" height="34" rx="4" fill="url(#idle)"/></g>
+<text x="76" y="366" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="start">0</text>
+<text x="233.5" y="366" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="middle">50</text>
+<text x="391" y="366" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="middle">100</text>
+<text x="548.5" y="366" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="middle">150</text>
+<rect x="28" y="390" width="22" height="22" rx="4" fill="#ff9f0a"/>
+<text x="60" y="408" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="start">working</text>
+<rect x="172" y="390" width="22" height="22" rx="4" fill="url(#idle)"/>
+<text x="204" y="408" font-size="24" font-weight="400" fill="#9ea7b0" text-anchor="start">done early, slice still running</text>
+</svg>
