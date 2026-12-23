@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 410" width="390" height="410" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">A real run in the terminal</title>
+<desc id="d">Left: the program run with window 80 and time slice 10, then Summary.txt. Right: the first turns in its log.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.5"/></filter></defs>
+<rect width="390" height="410" rx="18" fill="#161b22"/>
+<rect x="14" y="14" width="362" height="374" rx="12" fill="#212830" stroke="#3a424c" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M14 46h362" stroke="#3a424c" stroke-width="1.5"/>
+<circle cx="32" cy="30.0" r="4.5" fill="#3a424c"/>
+<circle cx="47" cy="30.0" r="4.5" fill="#3a424c"/>
+<circle cx="62" cy="30.0" r="4.5" fill="#3a424c"/>
+<text x="195" y="34.41" font-size="12.6" font-weight="600" fill="#a3adb8" text-anchor="middle" xml:space="preserve">round_robin</text>
+<text x="28" y="70.7" font-size="12.6" font-weight="700" fill="#ffb340" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">$</text>
+<text x="43.1704" y="70.7" font-size="12.6" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">printf '80\n10\n' | ./round_robin</text>
+<text x="28" y="89.7" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Enter Window Size:</text>
+<text x="28" y="108.7" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Enter Quantum Time:</text>
+<text x="28" y="127.7" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***     Writing To File!        ***</text>
+<text x="28" y="146.7" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***      Done   ***</text>
+<text x="28" y="165.7" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***     Writing To File!        ***</text>
+<text x="28" y="184.7" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***      Done   ***</text>
+<text x="28" y="213.2" font-size="12.6" font-weight="700" fill="#ffb340" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">$</text>
+<text x="43.1704" y="213.2" font-size="12.6" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">grep -v == Summary.txt</text>
+<text x="28" y="232.2" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">For window size = 80 and quantum time = 10</text>
+<text x="28" y="251.2" font-size="12.6" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Waiting Time = 1818.01</text>
+<text x="28" y="270.2" font-size="12.6" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Turn-around Time = 172997</text>
+<text x="28" y="289.2" font-size="12.6" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Context Switching = 3.458</text>
+<text x="28" y="308.2" font-size="12.6" font-weight="400" fill="#a3adb8" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">For window size = 90 and quantum time = 10</text>
+<text x="28" y="327.2" font-size="12.6" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Waiting Time = 2046.72</text>
+<text x="28" y="346.2" font-size="12.6" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Turn-around Time = 173056</text>
+<text x="28" y="365.2" font-size="12.6" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Context Switching = 3.458</text>
+</svg>

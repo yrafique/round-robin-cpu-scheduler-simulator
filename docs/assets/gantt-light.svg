@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The first ten processes, turn by turn</title>
+<desc id="d">Timeline of 33 turns with window 10 and time slice 10. P1 finishes first at 20 and P4 last at 330.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="1200" height="740" rx="28" fill="#f6f8fa"/>
+<rect x="36" y="36" width="1128" height="668" rx="20" fill="#ffffff" filter="url(#shadow)"/>
+<text x="70" y="90" font-size="28" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-0.67" xml:space="preserve">The first ten processes, turn by turn</text>
+<text x="70" y="122" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">window 10, time slice 10, read from the program's log</text>
+<path d="M122 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="122" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">0</text>
+<path d="M265 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="265" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">50</text>
+<path d="M408 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="408" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">100</text>
+<path d="M551 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="551" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">150</text>
+<path d="M694 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="694" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">200</text>
+<path d="M837 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="837" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">250</text>
+<path d="M980 160V604" fill="none" stroke="#d0d7de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="980" y="632" font-size="20" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">300</text>
+<text x="104" y="189" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P0</text>
+<path d="M122 182H1008.6" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="122.7" y="168" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="408.7" y="168" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="637.5" y="168" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="837.7" y="168" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="1009.3" y="168" width="17.16" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="1026.76" y="169" width="9.44" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="1049.2" y="189" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">320</text>
+<text x="104" y="233" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P1</text>
+<path d="M122 226H150.6" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="151.3" y="212" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<text x="191.2" y="233" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">20</text>
+<text x="104" y="277" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P2</text>
+<path d="M122 270H436.6" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="179.9" y="256" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="437.3" y="256" width="14.3" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="451.9" y="257" width="12.3" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="477.2" y="277" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">120</text>
+<text x="104" y="321" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P3</text>
+<path d="M122 314H865.6" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="208.5" y="300" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="465.9" y="300" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="666.1" y="300" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="866.3" y="300" width="17.16" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="883.76" y="301" width="9.44" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="906.2" y="321" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">270</text>
+<text x="104" y="365" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P4</text>
+<path d="M122 358H1037.2" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="237.1" y="344" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="494.5" y="344" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="694.7" y="344" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="894.9" y="344" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="1037.9" y="344" width="25.74" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="1063.94" y="345" width="0.86" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="1077.8" y="365" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">330</text>
+<text x="104" y="409" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P5</text>
+<path d="M122 402H722.6" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="265.7" y="388" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="523.1" y="388" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="723.3" y="388" width="2.86" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="726.46" y="389" width="23.74" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="763.2" y="409" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">220</text>
+<text x="104" y="453" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P6</text>
+<path d="M122 446H293.6" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="294.3" y="432" width="22.88" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="317.48" y="433" width="3.72" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="334.2" y="453" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">70</text>
+<text x="104" y="497" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P7</text>
+<path d="M122 490H922.8" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="322.9" y="476" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="551.7" y="476" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="751.9" y="476" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="923.5" y="476" width="22.88" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="946.68" y="477" width="3.72" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="963.4" y="497" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">290</text>
+<text x="104" y="541" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P8</text>
+<path d="M122 534H951.4" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="351.5" y="520" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="580.3" y="520" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="780.5" y="520" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="952.1" y="520" width="25.74" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="978.14" y="521" width="0.86" height="26" rx="4" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="992" y="541" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">300</text>
+<text x="104" y="585" font-size="20" font-weight="600" fill="#1f2328" text-anchor="end" xml:space="preserve">P9</text>
+<path d="M122 578H980" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="380.1" y="564" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="608.9" y="564" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="809.1" y="564" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<rect x="980.7" y="564" width="27.2" height="28" rx="4" fill="#ff9f0a"/>
+<text x="1020.6" y="585" font-size="20" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">310</text>
+<rect x="71" y="658" width="24" height="20" rx="3" fill="#ff9f0a" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="103" y="674" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">running</text>
+<rect x="208" y="658" width="24" height="20" rx="3" fill="#ffffff" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="240" y="674" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">finished early, CPU still held</text>
+<path d="M574.0 667h26" fill="none" stroke="#ffcf84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="607" y="674" font-size="20" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">waiting in the queue</text>
+<text x="1130" y="674" font-size="20" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">number: turnaround time</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 634" width="1200" height="634" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">A real run in the terminal</title>
+<desc id="d">Left: the program run with window 80 and time slice 10, then Summary.txt. Right: the first turns in its log.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="1200" height="634" rx="28" fill="#f6f8fa"/>
+<rect x="20" y="20" width="1160" height="586" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<path d="M20 66h1160" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="48" cy="43.0" r="7" fill="#d0d7de"/>
+<circle cx="72" cy="43.0" r="7" fill="#d0d7de"/>
+<circle cx="96" cy="43.0" r="7" fill="#d0d7de"/>
+<text x="600" y="49.825" font-size="19.5" font-weight="600" fill="#59636e" text-anchor="middle" xml:space="preserve">round_robin</text>
+<path d="M624 66V606" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="44" y="105" font-size="19.5" font-weight="700" fill="#8f4f00" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">$</text>
+<text x="67.478" y="105" font-size="19.5" font-weight="600" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">printf '80\n10\n' | ./round_robin</text>
+<text x="44" y="135" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Enter Window Size:</text>
+<text x="44" y="165" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Enter Quantum Time:</text>
+<text x="44" y="195" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***     Writing To File!        ***</text>
+<text x="44" y="225" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***      Done   ***</text>
+<text x="44" y="255" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***     Writing To File!        ***</text>
+<text x="44" y="285" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">***      Done   ***</text>
+<text x="44" y="330" font-size="19.5" font-weight="700" fill="#8f4f00" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">$</text>
+<text x="67.478" y="330" font-size="19.5" font-weight="600" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">grep -v == Summary.txt</text>
+<text x="44" y="360" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">For window size = 80 and quantum time = 10</text>
+<text x="44" y="390" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Waiting Time = 1818.01</text>
+<text x="44" y="420" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Turn-around Time = 172997</text>
+<text x="44" y="450" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Context Switching = 3.458</text>
+<text x="44" y="480" font-size="19.5" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">For window size = 90 and quantum time = 10</text>
+<text x="44" y="510" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Waiting Time = 2046.72</text>
+<text x="44" y="540" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Turn-around Time = 173056</text>
+<text x="44" y="570" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Average Context Switching = 3.458</text>
+<text x="648" y="105" font-size="19.5" font-weight="700" fill="#8f4f00" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">$</text>
+<text x="671.478" y="105" font-size="19.5" font-weight="600" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">grep 'At time' window=80* | head -16</text>
+<text x="648" y="135" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 10 With id = 0 and burst = 36</text>
+<text x="648" y="165" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 20 With id = 1 and burst = 0</text>
+<text x="648" y="195" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 30 With id = 2 and burst = 5</text>
+<text x="648" y="225" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 40 With id = 3 and burst = 26</text>
+<text x="648" y="255" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 50 With id = 4 and burst = 39</text>
+<text x="648" y="285" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 60 With id = 5 and burst = 11</text>
+<text x="648" y="315" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 70 With id = 6 and burst = -2</text>
+<text x="648" y="345" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 80 With id = 7 and burst = 28</text>
+<text x="648" y="375" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 90 With id = 8 and burst = 29</text>
+<text x="648" y="405" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 100 With id = 9 and burst = 30</text>
+<text x="648" y="435" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 110 With id = 10 and burst = 39</text>
+<text x="648" y="465" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 120 With id = 11 and burst = 39</text>
+<text x="648" y="495" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 130 With id = 12 and burst = 20</text>
+<text x="648" y="525" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 140 With id = 13 and burst = 43</text>
+<text x="648" y="555" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 150 With id = 14 and burst = 11</text>
+<text x="648" y="585" font-size="19.5" font-weight="400" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">At time = 160 With id = 15 and burst = 27</text>
+</svg>

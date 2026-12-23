@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 970" width="390" height="970" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">The scheduling loop</title>
+<desc id="d">Processes enter the queue one window at a time. Each turn takes the first, charges a full time slice, and either puts it at the back of the queue or records its turnaround.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="390" height="970" rx="18" fill="#f6f8fa"/>
+<path d="M191 77L191 92.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 97L186.5 88L195.5 88Z" fill="#59636e"/>
+<path d="M191 155L191 170.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 175L186.5 166L195.5 166Z" fill="#59636e"/>
+<path d="M191 233L191 248.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 253L186.5 244L195.5 244Z" fill="#59636e"/>
+<path d="M191 311L191 326.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 331L186.5 322L195.5 322Z" fill="#59636e"/>
+<path d="M191 389L191 404.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 409L186.5 400L195.5 400Z" fill="#59636e"/>
+<path d="M191 467L191 482.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 487L186.5 478L195.5 478Z" fill="#59636e"/>
+<path d="M191 545L191 560.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 565L186.5 556L195.5 556Z" fill="#59636e"/>
+<path d="M191 623L191 638.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 643L186.5 634L195.5 634Z" fill="#59636e"/>
+<path d="M191 701L191 716.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 721L186.5 712L195.5 712Z" fill="#59636e"/>
+<path d="M191 779L191 794.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M191 799L186.5 790L195.5 790Z" fill="#59636e"/>
+<path d="M56 282L36 282Q22 282 22 268L22 140Q22 126 36 126L50.2 126" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M55 126L46 130.5L46 121.5Z" fill="#59636e"/>
+<path d="M56 438L36 438Q22 438 22 424L22 316Q22 302 36 302L61.2 302" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M66 302L57 306.5L57 297.5Z" fill="#59636e"/>
+<path d="M326 750L336 750Q346 750 346 740L346 457.5Q346 446 334.5 446L327.8 446" fill="none" stroke="#8f4f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M323 446L332 441.5L332 450.5Z" fill="#8f4f00"/>
+<path d="M326 828L356 828Q370 828 370 814L370 444Q370 430 356 430L327.8 430" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M323 430L332 425.5L332 434.5Z" fill="#59636e"/>
+<rect x="56" y="20" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="43.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Read PF.txt</text>
+<text x="191" y="62.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">then window and quantum</text>
+<circle cx="320" cy="24" r="8.84" fill="#1f2328"/>
+<text x="320" y="28.29" font-size="12.35" font-weight="700" fill="#f6f8fa" text-anchor="middle" xml:space="preserve">1</text>
+<path d="M71.68 98H310.32L326 126L310.32 154H71.68L56 126Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="121.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">window &lt; 100?</text>
+<text x="191" y="140.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">no: stop</text>
+<rect x="56" y="176" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="199.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Open a log file</text>
+<text x="191" y="218.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">clear the three counters</text>
+<path d="M71.68 254H310.32L326 282L310.32 310H71.68L56 282Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="277.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Processes left?</text>
+<text x="191" y="296.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">no: averages, window += 10</text>
+<rect x="56" y="332" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="355.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Enqueue one window</text>
+<text x="191" y="374.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">in file order</text>
+<circle cx="320" cy="336" r="8.84" fill="#1f2328"/>
+<text x="320" y="340.29" font-size="12.35" font-weight="700" fill="#f6f8fa" text-anchor="middle" xml:space="preserve">2</text>
+<path d="M71.68 410H310.32L326 438L310.32 466H71.68L56 438Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="433.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Queue empty?</text>
+<text x="191" y="452.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">yes: next window</text>
+<rect x="56" y="488" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="511.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">dequeue(p)</text>
+<text x="191" y="530.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">switches += 1</text>
+<rect x="56" y="566" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="589.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Everyone still queued</text>
+<text x="191" y="608.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">waiting += quantum</text>
+<rect x="56" y="644" width="270" height="56" rx="12" fill="#ff9f0a" filter="url(#shadow)"/>
+<text x="191" y="667.84" font-size="14.3" font-weight="700" fill="#2b1700" text-anchor="middle" xml:space="preserve">burst −= quantum</text>
+<text x="191" y="686.04" font-size="13" font-weight="400" fill="#2b1700" text-anchor="middle" xml:space="preserve">time += quantum</text>
+<circle cx="320" cy="648" r="8.84" fill="#1f2328"/>
+<text x="320" y="652.29" font-size="12.35" font-weight="700" fill="#f6f8fa" text-anchor="middle" xml:space="preserve">3</text>
+<path d="M71.68 722H310.32L326 750L310.32 778H71.68L56 750Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
+<text x="191" y="745.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">burst &gt; 0?</text>
+<text x="191" y="764.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">yes: back of the queue</text>
+<rect x="56" y="800" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="191" y="823.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Finished</text>
+<text x="191" y="842.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">turnaround = time</text>
+<text x="22" y="888" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">No input is checked</text>
+<text x="22" y="910" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">1  No PF.txt: it crashes.</text>
+<text x="22" y="929" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">2  Window 0 or less: it never ends.</text>
+<text x="22" y="948" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">3  Time slice 0 or less: it never ends.</text>
+</svg>

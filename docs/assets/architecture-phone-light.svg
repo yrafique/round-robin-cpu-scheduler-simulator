@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 836" width="390" height="836" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Architecture of the simulator</title>
+<desc id="d">PF.txt and standard input feed one C++ program. It holds an array of Process, a linked-list Queue, a scheduling loop and three counter arrays, and writes a log and Summary.txt. study.py runs it 126 ways and saves results.json, which draws the pictures.</desc>
+<defs><filter id="shadow" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.13"/></filter></defs>
+<rect width="390" height="836" rx="18" fill="#f6f8fa"/>
+<rect x="16" y="18" width="170" height="68" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="101" y="47.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">PF.txt</text>
+<text x="101" y="66.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">10,000 processes</text>
+<rect x="204" y="18" width="170" height="68" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="289" y="47.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">stdin</text>
+<text x="289" y="66.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">window, quantum</text>
+<rect x="16" y="122" width="358" height="408" rx="16" fill="#e9edf1" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="32" y="148" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">round_robin</text>
+<text x="358" y="148" font-size="13" font-weight="400" fill="#59636e" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Source.cpp</text>
+<path d="M101 88L101 115.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101 120L96.5 111L105.5 111Z" fill="#59636e"/>
+<text x="110" y="108" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">fin</text>
+<path d="M289 88L289 115.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289 120L284.5 111L293.5 111Z" fill="#59636e"/>
+<text x="298" y="108" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">cin</text>
+<rect x="30" y="164" width="330" height="54" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="195" y="186.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">processes_array</text>
+<text x="195" y="205.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">Process *[10,000]</text>
+<path d="M195 220L195 249.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 254L190.5 245L199.5 245Z" fill="#59636e"/>
+<text x="205" y="242" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">enqueue one window</text>
+<rect x="30" y="256" width="330" height="104" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="44" y="278" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Queue</text>
+<text x="346" y="278" font-size="13" font-weight="400" fill="#59636e" text-anchor="end" xml:space="preserve">head to tail</text>
+<rect x="44" y="292" width="86.5" height="54" rx="8" fill="#ffeac9" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="87.25" y="314.68" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">PID 0</text>
+<text x="87.25" y="331.58" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">burst 46</text>
+<path d="M133.5 319L142.84 319" fill="none" stroke="#8f4f00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M147 319L139.2 322.9L139.2 315.1Z" fill="#8f4f00"/>
+<rect x="150" y="292" width="86.5" height="54" rx="8" fill="#ffeac9" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="193.25" y="314.68" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">PID 1</text>
+<text x="193.25" y="331.58" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">burst 10</text>
+<path d="M239.5 319L248.84 319" fill="none" stroke="#8f4f00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M253 319L245.2 322.9L245.2 315.1Z" fill="#8f4f00"/>
+<rect x="256" y="292" width="86.5" height="54" rx="8" fill="#ffeac9" stroke="#ff9f0a" stroke-width="1.5"/>
+<text x="299.25" y="314.68" font-size="13" font-weight="600" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">PID 2</text>
+<text x="299.25" y="331.58" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">burst 15</text>
+<path d="M80 362L80 393.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80 398L75.5 389L84.5 389Z" fill="#59636e"/>
+<text x="88" y="385" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">dequeue</text>
+<path d="M162 398L162 366.8" fill="none" stroke="#8f4f00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162 362L166.5 371L157.5 371Z" fill="#8f4f00"/>
+<text x="171" y="385" font-size="13" font-weight="600" fill="#1f2328" text-anchor="start" xml:space="preserve">enqueue, if work is left</text>
+<rect x="30" y="400" width="330" height="50" rx="12" fill="#ff9f0a" filter="url(#shadow)"/>
+<text x="195" y="420.84" font-size="14.3" font-weight="700" fill="#2b1700" text-anchor="middle" xml:space="preserve">main() loop</text>
+<text x="195" y="439.04" font-size="13" font-weight="400" fill="#2b1700" text-anchor="middle" xml:space="preserve">one turn: burst −= quantum</text>
+<path d="M195 452L195 465.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 470L190.5 461L199.5 461Z" fill="#59636e"/>
+<rect x="30" y="472" width="330" height="48" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="195" y="491.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">three int arrays</text>
+<text x="195" y="510.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">waiting, turnaround, switches</text>
+<path d="M101 532L101 563.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101 568L96.5 559L105.5 559Z" fill="#59636e"/>
+<path d="M289 532L289 563.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289 568L284.5 559L293.5 559Z" fill="#59636e"/>
+<text x="109" y="553" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">averages</text>
+<text x="297" y="553" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">each turn</text>
+<rect x="16" y="570" width="170" height="68" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="101" y="599.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">Summary.txt</text>
+<text x="101" y="618.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">three averages</text>
+<rect x="204" y="570" width="170" height="68" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="289" y="599.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">window=…txt</text>
+<text x="289" y="618.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">the full log</text>
+<path d="M101 640L101 667.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M101 672L96.5 663L105.5 663Z" fill="#59636e"/>
+<path d="M289 640L289 667.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M289 672L284.5 663L293.5 663Z" fill="#59636e"/>
+<rect x="16" y="674" width="358" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="195" y="697.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">docs/study.py</text>
+<text x="195" y="716.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">14 slices × 9 windows = 126 rows</text>
+<path d="M195 732L195 755.2" fill="none" stroke="#59636e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 760L190.5 751L199.5 751Z" fill="#59636e"/>
+<text x="205" y="750" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">results.json</text>
+<rect x="16" y="762" width="358" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="195" y="785.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" xml:space="preserve">docs/assets/build_assets.py</text>
+<text x="195" y="804.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">draws these pictures</text>
+</svg>

@@ -1,6 +1,6 @@
 """Compile Source.cpp, run it for a range of quanta, and save what it printed to docs/results.json.
 
-Run from the repo root (about a minute, uses ~700 MB of temporary disk):  python3 docs/study.py
+Run from the repo root (about two minutes, uses ~700 MB of temporary disk):  python3 docs/study.py
 """
 import collections
 import datetime
@@ -13,6 +13,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 QUANTA = [1, 2, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]
+TRACED = [1, 2, 5, 10, 20, 50]   # quanta whose first batch of five is kept slice by slice
 SUMMARY = re.compile(
     r"window size = (\d+) and quantum time = (\d+)\n"
     r"Average Waiting Time = (\S+)\nAverage Turn-around Time = (\S+)\nAverage Context Switching = (\S+)")
@@ -31,6 +32,15 @@ def first_batch(folder, window, quantum):
     log = (folder / f"window={window}, quantum={quantum}.txt").read_text()
     batch = log.split("======= New Batch at time = ")[1]
     return [{"pid": int(p), "end": int(t), "left": int(b)} for t, p, b in SLICE.findall(batch)]
+
+
+def session(folder):
+    """What a terminal shows for a short run: the output of real commands, kept line by line."""
+    commands = {"run": "printf '80\\n10\\n' | ./round_robin", "summary": "grep -v == Summary.txt",
+                "trace": "grep 'At time' window=80* | head -16"}
+    return {name: {"command": c, "output": subprocess.run(c, shell=True, text=True, cwd=folder, check=True,
+                                                         capture_output=True).stdout.splitlines()}
+            for name, c in commands.items()}
 
 
 def turnaround_with_handover(bursts, window, quantum):
@@ -61,9 +71,16 @@ def main():
                 results.append({"window": int(w), "quantum": q, "waiting": float(wait),
                                 "turnaround": float(turn), "switches": float(switches)})
             print("quantum", q, "done")
-        for q in (10, 50):
+        for q in TRACED:
             run(exe, folder, 5, q)
             timelines[q] = first_batch(folder, 5, q)
+        run(exe, folder, 10, 10)
+        first_ten = first_batch(folder, 10, 10)
+        for log in folder.glob("window=*.txt"):
+            log.unlink()   # the terminal session starts in a clean folder
+        terminal = session(folder)
+
+    counts = collections.Counter(bursts).values()
 
     # Each process needs ceil(burst / quantum) slices, whatever the window: check the program agrees.
     for r in results:
@@ -76,10 +93,13 @@ def main():
         "conditions": f"{platform.system()} {platform.machine()}, c++ -O2",
         "processes": len(bursts),
         "burst_min": min(bursts), "burst_max": max(bursts), "burst_mean": sum(bursts) / len(bursts),
-        "first_five_bursts": bursts[:5],
+        "first_ten_bursts": bursts[:10],
+        "times_each_burst_occurs": [min(counts), max(counts)],
         "turnaround_with_handover_window_10": {q: turnaround_with_handover(bursts, 10, q) for q in QUANTA},
         "results": results,
         "timelines_window_5": timelines,
+        "timeline_window_10_quantum_10": first_ten,
+        "terminal": terminal,
     }, indent=1) + "\n")
 
 
