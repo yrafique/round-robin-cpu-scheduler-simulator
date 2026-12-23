@@ -196,10 +196,13 @@ PF.txt                        the 10,000 processes
 docs/study.py                 runs every setting and checks the switch counts
 docs/results.json             what the program printed
 docs/assets/build_assets.py   draws the pictures; kit.py holds the colours and shapes
+LICENSE                       MIT
 ```
 
 ## About
 
-A two-person course project for Operating System Principles at Kuwait University, spring 2012, written by Yousef Rafique and a teammate and published here in 2022. The study script, results file and pictures were added in 2026.
+A two-person course project for Operating System Principles at Kuwait University, spring 2012, written by Yousef Rafique and Naser Al-Ibrahim and published here in 2022. The study script, results file and pictures were added in 2026.
 
-There is no licence yet, because the code has two authors.
+## Licence
+
+[MIT](LICENSE)
