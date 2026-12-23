@@ -122,6 +122,7 @@ public:
 		}*/
 		while (q.dequeue(p))
 			enqueue(p);
+		delete p;
 	}
 
 
@@ -151,11 +152,13 @@ int main(){
 
 	ofstream fout;
 	ofstream summary_output;
-	summary_output.open("Summary.txt");
 
 	// Read number of process and allocate array memory for the processes./
 	float   number_of_processes;
-	fin >>  number_of_processes;
+	if (!(fin >> number_of_processes) || number_of_processes < 1){
+		cerr<<"Error: PF.txt is missing, or does not start with the number of processes."<<endl;
+		return 1;
+	}
 
 	processes_array			= new Process *[number_of_processes]  ;
 	turnaround_time			= new int	   [number_of_processes]  ;
@@ -165,19 +168,30 @@ int main(){
 
 	//	Store processes into the array
 	for (int i=0; i<number_of_processes; i++){
-		fin>>id>>burst;
+		// The id is used as an array index below.
+		if (!(fin>>id>>burst) || id < 0 || id >= number_of_processes){
+			cerr<<"Error: PF.txt has a missing or wrong process at row "<<i+1<<"."<<endl;
+			return 1;
+		}
 		temp = new Process(id,burst);
 		processes_array[i] = temp;
 	}
 
 	int window_size;
 	cout<<"Enter Window Size:"<<endl;
-	cin >>window_size;
+	if (!(cin >>window_size) || window_size < 1){
+		cerr<<"Error: the window size must be a whole number of 1 or more."<<endl;
+		return 1;
+	}
 
 	int quantum_time;
 	cout<<"Enter Quantum Time:"<<endl;
-	cin >>quantum_time;
+	if (!(cin >>quantum_time) || quantum_time < 1){
+		cerr<<"Error: the quantum time must be a whole number of 1 or more."<<endl;
+		return 1;
+	}
 
+	summary_output.open("Summary.txt");
 
 	for (; window_size<100; window_size+=10)
 	{
@@ -238,6 +252,7 @@ int main(){
 				else
 					turnaround_time[p->PID] = time;
 			}
+			delete p;
 		}
 
 		if (DEBUG_MODE){
@@ -258,11 +273,15 @@ int main(){
 		summary_output<<"========================================================"<<endl;
 
 		// Quick Clean-up, return malloc'd space
-		q->~Queue();
-		delete context_switch_counter;
+		delete q;
+		delete[] context_switch_counter;
+		delete[] waiting_time;
 	} // For loop
 
-	delete temp;
+	for (int i=0; i<number_of_processes; i++)
+		delete processes_array[i];
+	delete[] processes_array;
+	delete[] turnaround_time;
 	summary_output.close();
 	return 0;
 }

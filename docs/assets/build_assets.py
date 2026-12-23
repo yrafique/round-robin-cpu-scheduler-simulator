@@ -256,7 +256,7 @@ def terminal(p, ph):
 
 
 # ------------------------------------------------------------------ diagrams
-def node(p, x, y, w, h, head, *sub, s=20, hot=False, mono=False, hexa=False, tag=None):
+def node(p, x, y, w, h, head, *sub, s=20, hot=False, mono=False, hexa=False):
     on = "accent" if hot else "panel"
     ink, soft = ("on_accent", "on_accent") if hot else ("ink", "muted")
     if hexa:
@@ -270,10 +270,6 @@ def node(p, x, y, w, h, head, *sub, s=20, hot=False, mono=False, hexa=False, tag
     p.text(x + w / 2, ty, head, s * 1.1, ink, 700, "middle", on=on, mono=mono)
     for i, t in enumerate(sub, 1):
         p.text(x + w / 2, ty + i * lh, t, s, soft, 400, "middle", on=on)
-    if tag:
-        r = s * .68
-        p.add(f'<circle cx="{x + w - 6:g}" cy="{y + 4:g}" r="{r:g}" fill="{p.c["ink"]}"/>')
-        p.text(x + w - 6, y + 4 + s * .33, tag, s * .95, "card", 700, "middle", on="ink")
 
 
 def linked(p, x, y, w, h, s, jobs):
@@ -385,30 +381,30 @@ def flow(p, ph):
         s, x, w, h, step, top = 13, 56, 270, 56, 78, 20
         y = lambda i: top + i * step
         cx, L, R = x + w / 2, x, x + w
-        steps = [("Read PF.txt", "then window and quantum", 0, 0, "1"), ("window < 100?", "no: stop", 1, 0, None),
-                 ("Open a log file", "clear the three counters", 0, 0, None), ("Processes left?", "no: averages, window += 10", 1, 0, None),
-                 ("Enqueue one window", "in file order", 0, 0, "2"), ("Queue empty?", "yes: next window", 1, 0, None),
-                 ("dequeue(p)", "switches += 1", 0, 0, None), ("Everyone still queued", "waiting += quantum", 0, 0, None),
-                 ("burst −= quantum", "time += quantum", 0, 1, "3"), ("burst > 0?", "yes: back of the queue", 1, 0, None),
-                 ("Finished", "turnaround = time", 0, 0, None)]
+        steps = [("Read PF.txt", "then window and quantum", 0, 0), ("window < 100?", "no: stop", 1, 0),
+                 ("Open a log file", "clear the three counters", 0, 0), ("Processes left?", "no: averages, window += 10", 1, 0),
+                 ("Enqueue one window", "in file order", 0, 0), ("Queue empty?", "yes: next window", 1, 0),
+                 ("dequeue(p)", "switches += 1", 0, 0), ("Everyone still queued", "waiting += quantum", 0, 0),
+                 ("burst −= quantum", "time += quantum", 0, 1), ("burst > 0?", "yes: back of the queue", 1, 0),
+                 ("Finished", "turnaround = time", 0, 0)]
         for i in range(len(steps) - 1):
             p.arrow([(cx, y(i) + h + 1), (cx, y(i + 1) - 1)], head=6)
         p.arrow([(L, y(3) + h / 2), (22, y(3) + h / 2), (22, y(1) + h / 2), (L - 1, y(1) + h / 2)], head=6)
         p.arrow([(L, y(5) + h / 2), (22, y(5) + h / 2), (22, y(3) + h - 8), (L + 10, y(3) + h - 8)], head=6)
         p.arrow([(R, y(9) + h / 2), (346, y(9) + h / 2), (346, y(5) + h / 2 + 8), (R - 3, y(5) + h / 2 + 8)], "accent_ink", 3, head=6)
         p.arrow([(R, y(10) + h / 2), (370, y(10) + h / 2), (370, y(5) + h / 2 - 8), (R - 3, y(5) + h / 2 - 8)], head=6)
-        for i, (a, b, hx, hot, tag) in enumerate(steps):
-            node(p, x, y(i), w, h, a, b, s=s, hexa=bool(hx), hot=bool(hot), tag=tag)
+        for i, (a, b, hx, hot) in enumerate(steps):
+            node(p, x, y(i), w, h, a, b, s=s, hexa=bool(hx), hot=bool(hot))
         yy = y(11) + 10
-        p.text(22, yy, "No input is checked", 15, weight=700)
-        for i, t in enumerate(("1  No PF.txt: it crashes.", "2  Window 0 or less: it never ends.", "3  Time slice 0 or less: it never ends.")):
+        p.text(22, yy, "Input is checked first", 15, weight=700)
+        for i, t in enumerate(("A missing or broken PF.txt, or a window or time", "slice below 1, stops the program with a message.")):
             p.text(22, yy + 22 + i * 19, t, s, "muted")
         return
     s, h = 20, 80
     y = lambda i: 74 + i * 124
     A, B, C, w = 70, 534, 872, 262
     mid = h / 2
-    node(p, A, y(0), w, h, "Read PF.txt", "then window, quantum", s=s, tag="1")
+    node(p, A, y(0), w, h, "Read PF.txt", "then window, quantum", s=s)
     p.arrow([(A + w / 2, y(0) + h + 1), (A + w / 2, y(1) - 1)])
     p.arrow([(A + w / 2, y(1) + h + 1), (A + w / 2, y(2) - 1)])
     p.text(A + w / 2 + 14, y(1) + h + 28, "yes", s, "muted")
@@ -426,7 +422,7 @@ def flow(p, ph):
     node(p, A, y(3), w, h, "Processes left?", s=s, hexa=True)
     p.arrow([(A, y(4) + mid), (34, y(4) + mid), (34, y(1) + mid), (A - 1, y(1) + mid)])
     node(p, A, y(4), w, h, "Write the averages", "window += 10", s=s)
-    node(p, B, y(3), w, h, "Enqueue a window", "in file order", s=s, tag="2")
+    node(p, B, y(3), w, h, "Enqueue a window", "in file order", s=s)
     p.arrow([(B + w, y(3) + mid), (834, y(3) + mid), (834, y(0) + mid), (C - 1, y(0) + mid)])
     p.arrow([(C + w / 2, y(0)), (C + w / 2, 34), (492, 34), (492, y(3) - 22), (A + w - 50, y(3) - 22), (A + w - 50, y(3) - 1)])
     p.text(660, 62, "yes: load the next window", s, "muted", anchor="middle")
@@ -439,16 +435,12 @@ def flow(p, ph):
     node(p, C, y(0), w, h, "Queue empty?", s=s, hexa=True)
     node(p, C, y(1), w, h, "dequeue(p)", "switches += 1", s=s)
     node(p, C, y(2), w, h, "Everyone still queued", "waiting += quantum", s=s)
-    node(p, C, y(3), w, h, "burst −= quantum", "time += quantum", s=s, hot=True, tag="3")
+    node(p, C, y(3), w, h, "burst −= quantum", "time += quantum", s=s, hot=True)
     node(p, C, y(4), w, h, "burst > 0?", "yes: back of the queue", s=s, hexa=True)
     node(p, C, y(5), w, h, "Finished", "turnaround = time", s=s)
-    p.text(B - 4, 150, "No input is checked", 24, weight=700)
-    for i, (n, a, b) in enumerate((("1", "No PF.txt:", "it crashes."), ("2", "Window 0 or less:", "it never ends."), ("3", "Time slice 0 or less:", "it never ends."))):
-        yy = 192 + i * 66
-        p.add(f'<circle cx="{B + 10}" cy="{yy - 7}" r="13.6" fill="{p.c["ink"]}"/>')
-        p.text(B + 10, yy, n, 19, "card", 700, "middle", on="ink")
-        p.text(B + 36, yy, a, s, "ink")
-        p.text(B + 36, yy + 27, b, s, "muted")
+    p.text(B - 4, 150, "Input is checked first", 24, weight=700)
+    for i, t in enumerate(("With a missing or broken", "PF.txt, or a window or time", "slice below 1, the program", "stops with a message.")):
+        p.text(B - 4, 184 + i * 28, t, s, "muted")
 
 
 if __name__ == "__main__":

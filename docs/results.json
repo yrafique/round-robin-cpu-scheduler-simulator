@@ -1,5 +1,5 @@
 {
- "measured_at": "2026-12-23T06:27:11+00:00",
+ "measured_at": "2026-12-23T06:50:34+00:00",
  "source": "Source.cpp and PF.txt, run by docs/study.py",
  "conditions": "Darwin arm64, c++ -O2",
  "processes": 10000,

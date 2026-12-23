@@ -69,9 +69,9 @@ One C++ file, one thread, no libraries beyond the standard one. A Python script 
 | Part | What it is |
 |---|---|
 | [`Process`](Source.cpp#L10-L28) | A process number, the CPU time it still needs, and a `link` to the next one |
-| [`Queue`](Source.cpp#L34-L135) | First in, first out, as a linked list written from scratch |
-| [`main()`](Source.cpp#L146-L268) | Loads the processes, then runs the scheduling loop once per window |
-| [`calcuate_average()`](Source.cpp#L294-L300) | Turns each counter array into one average |
+| [`Queue`](Source.cpp#L34-L136) | First in, first out, as a linked list written from scratch |
+| [`main()`](Source.cpp#L147-L287) | Loads the processes, then runs the scheduling loop once per window |
+| [`calcuate_average()`](Source.cpp#L313-L319) | Turns each counter array into one average |
 | [`study.py`](docs/study.py) | Compiles the program, runs 14 time slices, saves what it printed |
 
 ## The scheduling loop
@@ -80,7 +80,7 @@ One C++ file, one thread, no libraries beyond the standard one. A Python script 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/assets/flow-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="docs/assets/flow-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/flow-dark.svg">
-  <img src="docs/assets/flow-light.svg" width="100%" alt="Flow chart. Read PF.txt, the window and the quantum. While the window is under 100: open a log, then while processes are left, enqueue one window. While the queue is not empty: dequeue a process, count a switch, add the quantum to everyone still queued, subtract it from the burst and add it to the clock. If work is left, the process goes to the back of the queue; if not, its turnaround is recorded. Input is not checked: a missing PF.txt crashes the program, and a window or time slice of zero or less never ends.">
+  <img src="docs/assets/flow-light.svg" width="100%" alt="Flow chart. Read PF.txt, the window and the quantum. While the window is under 100: open a log, then while processes are left, enqueue one window. While the queue is not empty: dequeue a process, count a switch, add the quantum to everyone still queued, subtract it from the burst and add it to the clock. If work is left, the process goes to the back of the queue; if not, its turnaround is recorded. Input is checked first: with a missing or broken PF.txt, or a window or time slice below 1, the program stops with a message.">
 </picture></p>
 
 ## Under the hood
@@ -120,9 +120,8 @@ if (p->burst > 0)
 <br>
 
 - **Turns.** A process with CPU time *b* needs ⌈*b* / time slice⌉ turns. For all 10,000 that is 300,735 turns at a time slice of 1 and 34,580 at 10.
-- **Work per turn.** The scheduling itself is O(1). Counting the wait is not: [`waitingTimeCalculation`](Source.cpp#L109-L125) empties the queue into a second one and back again on every turn, so a turn costs O(window). The comment in the code says so: "Simple and highly ineffecient :)".
+- **Work per turn.** The scheduling itself is O(1). Counting the wait is not: [`waitingTimeCalculation`](Source.cpp#L109-L126) empties the queue into a second one and back again on every turn, so a turn costs O(window). The comment in the code says so: "Simple and highly ineffecient :)".
 - **A cheaper way.** Storing the time each process joined the queue would make it O(1): the wait is the finish time, minus the joining time, minus the process's own turns.
-- **Memory.** That function also leaves one `Process` unfreed per turn. It does not matter for a run of a few seconds, but it would in a long-lived program.
 
 </details>
 
@@ -178,6 +177,8 @@ python3 docs/assets/build_assets.py
 
 ### Checks
 
+[`docs/check.py`](docs/check.py) takes a few seconds. It gives the program 11 kinds of bad input, such as a missing `PF.txt` or a time slice of 0, and expects a clear message and an exit code of 1 each time. It also looks for memory errors and leaks in a valid run. The last run passed.
+
 `docs/study.py` stops if any of the 126 switch counts differs from the exact answer, the CPU time divided by the time slice, rounded up. The last run passed, and gave the same 126 rows as the run before it. The turnaround and switch figures also match the tables in the original 2012 report, for the five time slices it covers.
 
 ## What the model leaves out
@@ -186,7 +187,7 @@ python3 docs/assets/build_assets.py
 - **A switch is counted but costs nothing.** On real hardware each one takes time, which is the usual argument against a very short time slice.
 - **Waiting starts at the window.** Time spent before a process enters the queue is in the turnaround figure, not in the waiting figure.
 - **Everyone arrives at once.** There are no later arrivals, priorities or input/output.
-- **Input is not checked.** Use a window from 1 to 99 and a time slice of at least 1. A zero in either never ends, and keeps writing to the log.
+- **Windows stop at 99.** A window of 100 or more runs nothing and leaves `Summary.txt` empty.
 
 ## Layout
 
@@ -194,6 +195,7 @@ python3 docs/assets/build_assets.py
 Source.cpp                    the simulator
 PF.txt                        the 10,000 processes
 docs/study.py                 runs every setting and checks the switch counts
+docs/check.py                 checks bad input, memory errors and leaks
 docs/results.json             what the program printed
 docs/assets/build_assets.py   draws the pictures; kit.py holds the colours and shapes
 LICENSE                       MIT

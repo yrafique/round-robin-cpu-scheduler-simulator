@@ -34,8 +34,6 @@
 <rect x="56" y="20" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
 <text x="191" y="43.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Read PF.txt</text>
 <text x="191" y="62.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">then window and quantum</text>
-<circle cx="320" cy="24" r="8.84" fill="#1f2328"/>
-<text x="320" y="28.29" font-size="12.35" font-weight="700" fill="#f6f8fa" text-anchor="middle" xml:space="preserve">1</text>
 <path d="M71.68 98H310.32L326 126L310.32 154H71.68L56 126Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
 <text x="191" y="121.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">window &lt; 100?</text>
 <text x="191" y="140.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">no: stop</text>
@@ -48,8 +46,6 @@
 <rect x="56" y="332" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
 <text x="191" y="355.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Enqueue one window</text>
 <text x="191" y="374.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">in file order</text>
-<circle cx="320" cy="336" r="8.84" fill="#1f2328"/>
-<text x="320" y="340.29" font-size="12.35" font-weight="700" fill="#f6f8fa" text-anchor="middle" xml:space="preserve">2</text>
 <path d="M71.68 410H310.32L326 438L310.32 466H71.68L56 438Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
 <text x="191" y="433.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Queue empty?</text>
 <text x="191" y="452.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">yes: next window</text>
@@ -62,16 +58,13 @@
 <rect x="56" y="644" width="270" height="56" rx="12" fill="#ff9f0a" filter="url(#shadow)"/>
 <text x="191" y="667.84" font-size="14.3" font-weight="700" fill="#2b1700" text-anchor="middle" xml:space="preserve">burst −= quantum</text>
 <text x="191" y="686.04" font-size="13" font-weight="400" fill="#2b1700" text-anchor="middle" xml:space="preserve">time += quantum</text>
-<circle cx="320" cy="648" r="8.84" fill="#1f2328"/>
-<text x="320" y="652.29" font-size="12.35" font-weight="700" fill="#f6f8fa" text-anchor="middle" xml:space="preserve">3</text>
 <path d="M71.68 722H310.32L326 750L310.32 778H71.68L56 750Z" fill="#ffffff" stroke="#8f4f00" stroke-width="2" stroke-linejoin="round"/>
 <text x="191" y="745.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">burst &gt; 0?</text>
 <text x="191" y="764.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">yes: back of the queue</text>
 <rect x="56" y="800" width="270" height="56" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" filter="url(#shadow)"/>
 <text x="191" y="823.84" font-size="14.3" font-weight="700" fill="#1f2328" text-anchor="middle" xml:space="preserve">Finished</text>
 <text x="191" y="842.04" font-size="13" font-weight="400" fill="#59636e" text-anchor="middle" xml:space="preserve">turnaround = time</text>
-<text x="22" y="888" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">No input is checked</text>
-<text x="22" y="910" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">1  No PF.txt: it crashes.</text>
-<text x="22" y="929" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">2  Window 0 or less: it never ends.</text>
-<text x="22" y="948" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">3  Time slice 0 or less: it never ends.</text>
+<text x="22" y="888" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Input is checked first</text>
+<text x="22" y="910" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">A missing or broken PF.txt, or a window or time</text>
+<text x="22" y="929" font-size="13" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">slice below 1, stops the program with a message.</text>
 </svg>
